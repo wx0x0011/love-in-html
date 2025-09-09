@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>给你的一封小情书 💌</title>
+  <meta name="description" content="一页式告白网页，甜甜的。" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+  <div class="twinkle"></div>
+  <div class="hearts-bg" id="heartsBg"></div>
+  <main>
+    <section class="card" id="card">
+      <div class="ribbon">❤</div>
+      <h1 id="title">嘿，你好 👋</h1>
+      <div class="subtitle" id="subtitle">想和你说点小心事…</div>
+
+      <div class="typewriter" id="typewriter"><span class="cursor"></span></div><!-- 在js更改即可 -->
+
+      <div class="actions">
+        <button class="btn-yes" id="yesBtn">愿意 💖</button>
+        <button class="btn-no" id="noBtn" aria-label="再想想">再想想 😅</button>
+      </div>
+
+      <section class="letter">
+        <h2>给你的一封小情书</h2>
+        <p id="letterText"></p>
+      </section>
+
+      <div class="bar">
+        <span class="icon">📎</span><span>已为你准备好分享链接与小彩蛋</span>
+        <div class="music">
+          <button id="musicBtn" title="播放/暂停音乐">♪ 音乐</button>
+        </div>
+      </div>
+      <div class="note">Tips：点击“愿意”会有彩蛋；“再想想”会调皮地躲开你 😝</div>
+    </section>
+  </main>
+
+  <div class="success" id="success">
+    <h3 id="successText">耶！从今天起，我们就是<span style="color:var(--accent)">甜甜</span>的啦～</h3>
+  </div>
+
+  <audio id="bgm" preload="none" src="assets/audio/music.mp3"></audio>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
